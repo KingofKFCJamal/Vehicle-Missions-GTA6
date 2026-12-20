@@ -1,0 +1,117 @@
+Pool,ID,Weapon
+vehicleGuns,0x63701876,Duke 1922 Pistol
+vehicleGuns,0x29EB8AE0,Fairview Kalinga .50
+vehicleGuns,0x362C337E,Girardi ES9 Pistol
+vehicleGuns,0x58A6DAA2,Klose K17 MCD Pistol
+vehicleGuns,0x5875B5DC,Klose K17 Pistol
+vehicleGuns,0x7F0243FE,Pistol
+vehicleGuns,0x9FCAD864,Schlamm DRX Pistol
+vehicleGuns,0xA0F6D6A7,Scorpio Nipper .38
+vehicleGuns,0x63900E61,Duke Mustang .357 Revolver
+vehicleGuns,0xB0942FB7,Hawk & Little .38
+vehicleGuns,0x796A1F2A,Hawk & Little Morgan
+vehicleGuns,0xA96D4140,Scorpio Akulus Revolver
+vehicleGuns,0x40C2BFB8,Wortham WCR1
+vehicleGuns,0x78F78BAD,AdB PD-90
+vehicleGuns,0x5EA6E528,BZI Vatra
+vehicleGuns,0x3B209582,Deever Tech DSG SMG
+vehicleGuns,0x42A2194A,Schlamm DW-9 SMG
+vehicleGuns,0x9B877501,Vom Feuer VF5
+vehicleGuns,0xEDDA1BF8,Vom Feuer VF5C
+vehicleGuns,0x241C85A2,Wortham W-10
+vehicleGuns,0x817F229B,Zhang Wu Type 9
+vehicleGuns,0x73C0E6BD,Fortune & Son Gorse 425
+vehicleGuns,0xF238661C,Fortune & Son Moreland 850
+vehicleGuns,0x2E40179C,Girardi AZ1200 Shotgun
+vehicleGuns,0xA4C51AAE,Girardi Super400 Shotgun
+vehicleGuns,0x218CBD7D,Girardi Verro Shotgun
+vehicleGuns,0x8A47693C,Goodwin Comshot 12
+vehicleGuns,0x62315124,Kozlov KVGA-12
+vehicleGuns,0x6EE185AC,Mason & Keen Longshot
+vehicleGuns,0xDD26FA33,Mason & Keen Shortstraw
+vehicleGuns,0xE33BF980,Shotgun
+vehicleGuns,0x3A7F4DE1,Shrewsbury Drifter Shotgun
+vehicleGuns,0xF6A49C8C,Shrewsbury Hobo Shotgun
+vehicleGuns,0xD20C3144,AdB FRA
+vehicleGuns,0xA13BCF8E,Assault Rifle
+vehicleGuns,0x298D4E30,Duke 556 Assault Rifle
+vehicleGuns,0x1CDD313E,Hillinger Heathen
+vehicleGuns,0x01B42DD9,Kozlov Hind Assault Rifle
+vehicleGuns,0x5DD5E66D,Kozlov KZ-59
+vehicleGuns,0xB371B958,Vom Feuer VF-G1
+vehicleGuns,0xE685E32F,Hawk & Little Mediator
+vehicleGuns,0xACBF3E81,Hillinger M306
+vehicleGuns,0xCF339C0D,Hillinger M306 TMR
+vehicleGuns,0x77080F3E,Wortham W-14
+vehicleGuns,0x5694B416,Wortham W-22
+vehicleGuns,0xF6F083A9,Fairview FF-50
+vehicleGuns,0x2F824957,Fairview FF-SR
+vehicleGuns,0x13A8DC79,Fortune & Son Laird 350
+vehicleGuns,0x3DB03763,Shrewsbury SM-69
+vehicleGuns,0xC4E9D4ED,Shrewsbury SMS-01
+vehicleGuns,0xD1882243,AdB M350
+vehicleGuns,0xF2FB85F4,Goodwin LMG 6
+streetCompact,0x63701876,Duke 1922 Pistol
+streetCompact,0x29EB8AE0,Fairview Kalinga .50
+streetCompact,0x362C337E,Girardi ES9 Pistol
+streetCompact,0x58A6DAA2,Klose K17 MCD Pistol
+streetCompact,0x5875B5DC,Klose K17 Pistol
+streetCompact,0x7F0243FE,Pistol
+streetCompact,0x9FCAD864,Schlamm DRX Pistol
+streetCompact,0xA0F6D6A7,Scorpio Nipper .38
+streetCompact,0x63900E61,Duke Mustang .357 Revolver
+streetCompact,0xB0942FB7,Hawk & Little .38
+streetCompact,0x796A1F2A,Hawk & Little Morgan
+streetCompact,0xA96D4140,Scorpio Akulus Revolver
+streetCompact,0x40C2BFB8,Wortham WCR1
+streetCompact,0x78F78BAD,AdB PD-90
+streetCompact,0x5EA6E528,BZI Vatra
+streetCompact,0x3B209582,Deever Tech DSG SMG
+streetCompact,0x42A2194A,Schlamm DW-9 SMG
+streetCompact,0x9B877501,Vom Feuer VF5
+streetCompact,0xEDDA1BF8,Vom Feuer VF5C
+streetCompact,0x241C85A2,Wortham W-10
+streetCompact,0x817F229B,Zhang Wu Type 9
+streetLong,0x73C0E6BD,Fortune & Son Gorse 425
+streetLong,0xF238661C,Fortune & Son Moreland 850
+streetLong,0x2E40179C,Girardi AZ1200 Shotgun
+streetLong,0xA4C51AAE,Girardi Super400 Shotgun
+streetLong,0x218CBD7D,Girardi Verro Shotgun
+streetLong,0x8A47693C,Goodwin Comshot 12
+streetLong,0x62315124,Kozlov KVGA-12
+streetLong,0x6EE185AC,Mason & Keen Longshot
+streetLong,0xDD26FA33,Mason & Keen Shortstraw
+streetLong,0xE33BF980,Shotgun
+streetLong,0x3A7F4DE1,Shrewsbury Drifter Shotgun
+streetLong,0xF6A49C8C,Shrewsbury Hobo Shotgun
+streetLong,0xD20C3144,AdB FRA
+streetLong,0xA13BCF8E,Assault Rifle
+streetLong,0x298D4E30,Duke 556 Assault Rifle
+streetLong,0x1CDD313E,Hillinger Heathen
+streetLong,0x01B42DD9,Kozlov Hind Assault Rifle
+streetLong,0x5DD5E66D,Kozlov KZ-59
+streetLong,0xB371B958,Vom Feuer VF-G1
+streetLong,0xE685E32F,Hawk & Little Mediator
+streetLong,0xACBF3E81,Hillinger M306
+streetLong,0xCF339C0D,Hillinger M306 TMR
+streetLong,0x77080F3E,Wortham W-14
+streetLong,0x5694B416,Wortham W-22
+streetLong,0xF6F083A9,Fairview FF-50
+streetLong,0x2F824957,Fairview FF-SR
+streetLong,0x13A8DC79,Fortune & Son Laird 350
+streetLong,0x3DB03763,Shrewsbury SM-69
+streetLong,0xC4E9D4ED,Shrewsbury SMS-01
+streetLong,0xD1882243,AdB M350
+streetLong,0xF2FB85F4,Goodwin LMG 6
+explosiveWeapons,0xC24E18BF,Frag Grenade
+explosiveWeapons,0x517AB3F0,Molotov
+explosiveWeapons,0x7115D13A,Deever Tech GLR40
+explosiveWeapons,0x1FEF3CBD,Hauners H-AT (H-AT Launcher) 1
+brawlMelee,0x29E48687,Baseball Bat
+brawlMelee,0xA856495A,Aluminum Bat
+brawlMelee,0x4969611C,Combat Knife
+brawlMelee,0x6B992EEE,Hunting Knife
+brawlMelee,0x3DEF9F33,Switchblade
+brawlMelee,0xA17B7528,Survival Knife
+brawlMelee,0x8D6185FC,Bushcraft Knife
+brawlMelee,0xBB98E9A9,EDC Knife

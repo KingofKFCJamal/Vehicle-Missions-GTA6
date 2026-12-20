@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.21)
+project(VehicleMissions CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded")
+
+add_compile_definitions(NOMINMAX WIN32_LEAN_AND_MEAN)
+set(VICEHOOK_SDK "$ENV{VICEHOOK_SDK}" CACHE PATH "ViceHook 0.16.0 SDK")
+add_library(VehicleMissions SHARED plugin.cpp)
+target_include_directories(VehicleMissions PRIVATE ${VICEHOOK_SDK}/inc)
+target_link_libraries(VehicleMissions PRIVATE ${VICEHOOK_SDK}/lib/ViceHook.lib)
+set_target_properties(VehicleMissions PROPERTIES SUFFIX ".asi")
+add_executable(checks checks.cpp)
