@@ -16,3 +16,5 @@ Five vehicle-based side jobs for GTA VI, each with randomized assignments and un
 - Fuel gauge, low-fuel alerts and gas station refueling
 - Driving violations while carrying passengers or patients
 - Configurable base pay, level multipliers and bonuses for each service
+
+For police services, press horn then M.
