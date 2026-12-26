@@ -6,6 +6,7 @@
 #include "core.h"
 #include "main.h"
 #include "natives.h"
+#include "RunnerApi.h"
 #include "model.h"
 #include "hud.h"
 using namespace ENTITY;
@@ -800,7 +801,21 @@ void onKey(DWORD k,WORD,BYTE,BOOL,BOOL,BOOL was,BOOL up){
  if(k=='M')InterlockedExchange(&key,9);
 }
 BOOL WINAPI DllMain(HMODULE m,DWORD reason,LPVOID){
- if(reason==DLL_PROCESS_ATTACH){module=m;DisableThreadLibraryCalls(m);keyboardHandlerRegister(onKey);scriptRegister(m,script);scriptRegisterAdditionalThread(m,drawPrisonLoading);}
+ if(reason==DLL_PROCESS_ATTACH){module=m;DisableThreadLibraryCalls(m);keyboardHandlerRegister(onKey);scriptRegister(m, [](){
+        // Some hosts start fibers before the native table is populated.
+        // Bound the delay for hosts without this particular timer hash.
+        for (int tries=0; tries<120 && !nativeExists(0x582C0998B0981713ull); ++tries)
+            scriptWait(0);
+        logLine("VehicleMissions: runner preview entering script");
+        script();
+    });scriptRegister(m, [](){
+        // Some hosts start fibers before the native table is populated.
+        // Bound the delay for hosts without this particular timer hash.
+        for (int tries=0; tries<120 && !nativeExists(0x582C0998B0981713ull); ++tries)
+            scriptWait(0);
+        logLine("VehicleMissions: runner preview entering drawPrisonLoading");
+        drawPrisonLoading();
+    });}
  if(reason==DLL_PROCESS_DETACH){scriptUnregister(m);keyboardHandlerUnregister(onKey);}
  return TRUE;
 }
